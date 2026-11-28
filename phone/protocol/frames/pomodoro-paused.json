@@ -1,0 +1,10 @@
+{
+  "body" : {
+    "event" : "paused",
+    "phase" : "focus"
+  },
+  "max_value" : 20,
+  "seq" : 4,
+  "type" : "Pomodoro",
+  "type_code" : 3
+}

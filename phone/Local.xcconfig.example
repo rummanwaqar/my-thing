@@ -1,0 +1,7 @@
+// Copy to Local.xcconfig and fill in. Not committed.
+// Team ID: Xcode > Settings > Accounts > your Apple ID > Personal Team,
+// or after one signed build: `security find-certificate -c "Apple Development" -p | openssl x509 -noout -subject` (OU=...).
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Personal Team bundle IDs must be unique across all Apple accounts.
+PRODUCT_BUNDLE_IDENTIFIER = dev.yourname.mythinglink

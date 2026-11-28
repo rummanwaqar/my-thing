@@ -1,0 +1,28 @@
+{
+  "body" : {
+    "config" : {
+      "brightness" : 80,
+      "clock_24h" : true,
+      "lock_grace_s" : 60,
+      "presets" : [
+        {
+          "break_min" : 5,
+          "focus_min" : 25
+        },
+        {
+          "break_min" : 10,
+          "focus_min" : 50
+        },
+        {
+          "break_min" : 3,
+          "focus_min" : 15
+        }
+      ]
+    },
+    "hash" : "6f1a903e928c496a"
+  },
+  "max_value" : 20,
+  "seq" : 2,
+  "type" : "Config",
+  "type_code" : 18
+}

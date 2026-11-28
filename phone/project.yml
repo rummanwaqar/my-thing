@@ -1,0 +1,39 @@
+# Generates MyThingLink.xcodeproj (gitignored): `xcodegen` in this folder.
+# Signing team and bundle ID come from Local.xcconfig (gitignored, see Local.xcconfig.example).
+name: MyThingLink
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  MyThingLinkKit:
+    path: MyThingLinkKit
+targets:
+  MyThingLink:
+    type: application
+    platform: iOS
+    configFiles:
+      Debug: Base.xcconfig
+      Release: Base.xcconfig
+    sources:
+      - MyThingLink
+    dependencies:
+      - package: MyThingLinkKit
+    settings:
+      base:
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_CFBundleDisplayName: "MyThing Link"
+    info:
+      path: MyThingLink/Info.plist
+      properties:
+        UIBackgroundModes: [bluetooth-central]
+        NSCalendarsFullAccessUsageDescription: "Your calendar is sent to my-thing so it can show the week's events."

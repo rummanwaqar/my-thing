@@ -1,0 +1,10 @@
+{
+  "body" : {
+    "firmware" : "0.1.0",
+    "protocol" : 1
+  },
+  "max_value" : 20,
+  "seq" : 0,
+  "type" : "Hello",
+  "type_code" : 1
+}

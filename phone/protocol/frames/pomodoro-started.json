@@ -1,0 +1,11 @@
+{
+  "body" : {
+    "ends_at" : 1796027100,
+    "event" : "started",
+    "phase" : "focus"
+  },
+  "max_value" : 20,
+  "seq" : 2,
+  "type" : "Pomodoro",
+  "type_code" : 3
+}

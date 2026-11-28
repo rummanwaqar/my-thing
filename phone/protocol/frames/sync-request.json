@@ -1,0 +1,13 @@
+{
+  "body" : {
+    "want" : [
+      "time",
+      "calendar",
+      "config"
+    ]
+  },
+  "max_value" : 20,
+  "seq" : 1,
+  "type" : "SyncRequest",
+  "type_code" : 2
+}

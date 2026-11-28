@@ -1,0 +1,11 @@
+{
+  "body" : {
+    "code" : "bad_json",
+    "message" : "expected key \"want\"",
+    "seq" : 9
+  },
+  "max_value" : 20,
+  "seq" : 4,
+  "type" : "Error",
+  "type_code" : 127
+}

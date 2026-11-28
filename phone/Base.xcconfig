@@ -1,0 +1,5 @@
+// Shared settings. Per-machine signing lives in Local.xcconfig (gitignored).
+PRODUCT_BUNDLE_IDENTIFIER = dev.mything.mythinglink
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

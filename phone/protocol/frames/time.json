@@ -1,0 +1,13 @@
+{
+  "body" : {
+    "next_dst_change" : 1806195600,
+    "next_offset_s" : 7200,
+    "offset_s" : 3600,
+    "utc" : 1796025300,
+    "zone" : "Europe/Amsterdam"
+  },
+  "max_value" : 20,
+  "seq" : 0,
+  "type" : "Time",
+  "type_code" : 16
+}

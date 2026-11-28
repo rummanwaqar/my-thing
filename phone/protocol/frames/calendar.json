@@ -1,0 +1,56 @@
+{
+  "body" : {
+    "events" : [
+      {
+        "all_day" : false,
+        "calendar" : "Work",
+        "color" : "#1a73e8",
+        "end" : 1796028300,
+        "id" : "6A1F0C2E-77B4-4E0A-9C51-2B8E3D4F5A60:1@1796027400",
+        "kind" : "booked",
+        "location" : "285W 5th-4FL-Room 306 (6)",
+        "start" : 1796027400,
+        "title" : "Standup"
+      },
+      {
+        "all_day" : false,
+        "calendar" : "Work",
+        "color" : "#1a73e8",
+        "end" : 1796036400,
+        "id" : "0B9D2A41-3C5E-4F60-8A71-92B3C4D5E6F7:1@1796029200",
+        "kind" : "focus",
+        "start" : 1796029200,
+        "title" : "Focus time"
+      },
+      {
+        "all_day" : false,
+        "calendar" : "Work",
+        "color" : "#1a73e8",
+        "end" : 1796047200,
+        "id" : "C3D4E5F6-0718-4293-A4B5-C6D7E8F90A1B:1@1796043600",
+        "kind" : "pending",
+        "location" : "Main Conference Room (311)",
+        "start" : 1796043600,
+        "title" : "Café met Zoë ☕"
+      },
+      {
+        "all_day" : true,
+        "calendar" : "Family",
+        "color" : "#33b679",
+        "end" : 1796511600,
+        "id" : "9E8D7C6B-5A49-4382-9170-6F5E4D3C2B1A:1@1796425200",
+        "kind" : "other",
+        "start" : 1796425200,
+        "title" : "Sinterklaas"
+      }
+    ],
+    "generated_at" : 1796025300,
+    "hash" : "bd3cc1c6080d1f1b",
+    "window_end" : 1796630100,
+    "window_start" : 1796025300
+  },
+  "max_value" : 20,
+  "seq" : 1,
+  "type" : "Calendar",
+  "type_code" : 17
+}

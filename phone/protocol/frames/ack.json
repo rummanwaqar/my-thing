@@ -1,0 +1,9 @@
+{
+  "body" : {
+    "seq" : 1
+  },
+  "max_value" : 20,
+  "seq" : 3,
+  "type" : "Ack",
+  "type_code" : 126
+}
